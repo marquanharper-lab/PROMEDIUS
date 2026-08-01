@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Request an Instant Quote | ProMedius</title>
+<meta name="description" content="Tell us about your marketing, media, or event project and get a starting quote from the ProMedius team.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Request an Instant Quote | ProMedius">
+<meta property="og:description" content="Tell us about your marketing, media, or event project and get a starting quote from the ProMedius team.">
+<meta property="og:image" content="images/icon.png">
+<meta property="og:image:width" content="418">
+<meta property="og:image:height" content="511">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Request an Instant Quote | ProMedius">
+<meta name="twitter:description" content="Tell us about your marketing, media, or event project and get a starting quote from the ProMedius team.">
+<meta name="twitter:image" content="images/icon.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='46' fill='%232ECC71'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<div id="page-loader" class="page-loader" aria-hidden="true">
+  <div class="loader-ring">
+    <svg viewBox="0 0 100 100">
+      <circle class="loader-ring-track" cx="50" cy="50" r="44"></circle>
+      <circle class="loader-ring-progress" cx="50" cy="50" r="44"></circle>
+    </svg>
+    <img src="images/icon.png" alt="" class="loader-icon">
+  </div>
+</div>
+<noscript><style>.page-loader{display:none;}</style></noscript>
+
+<div class="announcement">
+  <span>Now booking marketing, media, and event production projects. <a href="quote.html">Request a quote &rarr;</a></span>
+  <button class="announcement-close" aria-label="Dismiss announcement">&times;</button>
+</div>
+
+<header class="site-header">
+  <div class="container">
+    <a href="index.html" class="logo"><img src="images/logo.png" alt="ProMedius"></a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="index.html">Home</a>
+      <div class="nav-item-dropdown">
+        <a href="services.html">Services</a>
+        <div class="dropdown-panel">
+          <a href="services-marketing.html">Marketing</a>
+          <a href="services-photography-videography.html">Photography and Videography</a>
+          <a href="services-pro-audio-event-production.html">Pro Audio and Event Production</a>
+        </div>
+      </div>
+      <a href="work.html">Work</a>
+      <a href="about.html">About</a>
+      <a href="reviews.html">Reviews</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <a href="quote.html" class="btn btn--accent nav-cta">Request a Quote</a>
+      <button class="menu-toggle" aria-label="Open menu" aria-expanded="false"><span></span></button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-menu">
+  <a href="index.html">Home</a>
+  <a href="services.html">Services</a>
+  <a href="work.html">Work</a>
+  <a href="about.html">About</a>
+  <a href="reviews.html">Reviews</a>
+  <a href="contact.html">Contact</a>
+  <a href="quote.html" class="btn btn--accent btn--block">Request a Quote</a>
+</div>
+
+<main>
+  <section class="page-hero container" style="padding-bottom:24px;">
+    <div class="reveal">
+      <span class="eyebrow">Instant Quote</span>
+      <h1 class="h1">Request an Instant Quote</h1>
+      <p class="lede">Tell us about your project. We'll follow up to confirm details and put together a quote that fits.</p>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:24px;">
+    <div class="container" style="max-width:860px;">
+
+      <div class="form-note reveal">
+        This quote is a starting point. Final pricing is confirmed after a short consultation and once all project details are finalized. We typically respond within <strong>[Insert real turnaround, e.g., 1&ndash;2 business days]</strong>.
+      </div>
+
+      <form id="quote-form" class="form-card reveal">
+
+        <div class="field-group">
+          <label>Which service do you need? <span class="req">*</span></label>
+          <div class="service-choice">
+            <input type="radio" id="svc-marketing" name="service" value="Marketing" required>
+            <label for="svc-marketing">Marketing</label>
+
+            <input type="radio" id="svc-photo" name="service" value="Photography">
+            <label for="svc-photo">Photography</label>
+
+            <input type="radio" id="svc-video" name="service" value="Videography">
+            <label for="svc-video">Videography</label>
+
+            <input type="radio" id="svc-audio" name="service" value="Pro Audio">
+            <label for="svc-audio">Pro Audio</label>
+
+            <input type="radio" id="svc-lighting" name="service" value="Lighting">
+            <label for="svc-lighting">Lighting</label>
+
+            <input type="radio" id="svc-event" name="service" value="Event Production">
+            <label for="svc-event">Event Production</label>
+
+            <input type="radio" id="svc-multi" name="service" value="Multiple Services">
+            <label for="svc-multi">Multiple Services</label>
+
+            <input type="radio" id="svc-unsure" name="service" value="Not Sure Yet">
+            <label for="svc-unsure">Not Sure Yet</label>
+          </div>
+        </div>
+
+        <hr class="divider">
+
+        <h4 class="small text-muted" style="text-transform:uppercase; letter-spacing:0.06em; margin-bottom:18px;">Contact information</h4>
+        <div class="field-row field-row--2">
+          <div class="field-group">
+            <label for="name">Name <span class="req">*</span></label>
+            <input type="text" id="name" name="name" required autocomplete="name">
+          </div>
+          <div class="field-group">
+            <label for="company">Company or Organization</label>
+            <input type="text" id="company" name="company" autocomplete="organization">
+          </div>
+        </div>
+        <div class="field-row field-row--2">
+          <div class="field-group">
+            <label for="email">Email <span class="req">*</span></label>
+            <input type="email" id="email" name="email" required autocomplete="email">
+          </div>
+          <div class="field-group">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" autocomplete="tel">
+          </div>
+        </div>
+        <div class="field-row field-row--2">
+          <div class="field-group">
+            <label for="contact-pref">Preferred Contact Method</label>
+            <select id="contact-pref" name="contact_pref">
+              <option>Email</option>
+              <option>Phone</option>
+              <option>Text</option>
+            </select>
+          </div>
+          <div class="field-group">
+            <label for="heard">How Did You Hear About ProMedius?</label>
+            <select id="heard" name="heard">
+              <option>Referral</option>
+              <option>Social Media</option>
+              <option>Search Engine</option>
+              <option>Past Client</option>
+              <option>Other</option>
+            </select>
+          </div>
+        </div>
+        <div class="field-group">
+          <label for="description">Project Description <span class="req">*</span></label>
+          <textarea id="description" name="description" required placeholder="Tell us what you're working on..."></textarea>
+        </div>
+        <div class="field-row field-row--2">
+          <div class="field-group">
+            <label for="completion">Desired Completion Date</label>
+            <input type="date" id="completion" name="completion">
+          </div>
+          <div class="field-group">
+            <label for="budget">Estimated Budget</label>
+            <select id="budget" name="budget">
+              <option>Under $1,000</option>
+              <option>$1,000 &ndash; $2,500</option>
+              <option>$2,500 &ndash; $5,000</option>
+              <option>$5,000 &ndash; $10,000</option>
+              <option>$10,000+</option>
+              <option>Not sure yet</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Conditional: Event / Pro Audio / Lighting -->
+        <div class="conditional-section" data-conditional="event">
+          <h4>Event details</h4>
+          <div class="field-row field-row--2">
+            <div class="field-group"><label for="event-type">Event Type</label><input type="text" id="event-type" name="event_type"></div>
+            <div class="field-group"><label for="event-date">Event Date</label><input type="date" id="event-date" name="event_date"></div>
+          </div>
+          <div class="field-row field-row--2">
+            <div class="field-group"><label for="venue">Venue</label><input type="text" id="venue" name="venue"></div>
+            <div class="field-group"><label for="city">City</label><input type="text" id="city" name="city"></div>
+          </div>
+          <div class="field-row field-row--2">
+            <div class="field-group">
+              <label for="indoor-outdoor">Indoor or Outdoor</label>
+              <select id="indoor-outdoor" name="indoor_outdoor"><option>Indoor</option><option>Outdoor</option><option>Both</option></select>
+            </div>
+            <div class="field-group"><label for="attendance">Expected Attendance</label><input type="number" id="attendance" name="attendance" min="0"></div>
+          </div>
+          <div class="field-row field-row--2">
+            <div class="field-group"><label for="start-time">Event Start Time</label><input type="text" id="start-time" name="start_time" placeholder="e.g., 6:00 PM"></div>
+            <div class="field-group"><label for="end-time">Event End Time</label><input type="text" id="end-time" name="end_time" placeholder="e.g., 11:00 PM"></div>
+          </div>
+          <div class="field-row field-row--2">
+            <div class="field-group"><label for="setup-time">Setup Time Needed</label><input type="text" id="setup-time" name="setup_time"></div>
+            <div class="field-group"><label for="performers">Number of Performers/Speakers</label><input type="number" id="performers" name="performers" min="0"></div>
+          </div>
+          <div class="field-group"><label for="equipment">Equipment Needed</label><textarea id="equipment" name="equipment" placeholder="Sound, lighting, staging, etc."></textarea></div>
+          <div class="field-group"><label for="special">Special Production Requirements</label><textarea id="special" name="special"></textarea></div>
+        </div>
+
+        <!-- Conditional: Marketing -->
+        <div class="conditional-section" data-conditional="marketing">
+          <h4>Marketing details</h4>
+          <div class="field-row field-row--2">
+            <div class="field-group"><label for="biz-name">Business Name</label><input type="text" id="biz-name" name="biz_name"></div>
+            <div class="field-group"><label for="industry">Industry</label><input type="text" id="industry" name="industry"></div>
+          </div>
+          <div class="field-row field-row--2">
+            <div class="field-group"><label for="website">Website</label><input type="text" id="website" name="website"></div>
+            <div class="field-group"><label for="social">Current Social Media Accounts</label><input type="text" id="social" name="social"></div>
+          </div>
+          <div class="field-group"><label for="goals">Marketing Goals</label><textarea id="goals" name="goals"></textarea></div>
+          <div class="field-row field-row--2">
+            <div class="field-group"><label for="audience">Target Audience</label><input type="text" id="audience" name="audience"></div>
+            <div class="field-group"><label for="ad-budget">Advertising Budget</label><input type="text" id="ad-budget" name="ad_budget"></div>
+          </div>
+          <div class="field-group"><label for="start-date">Preferred Project Start Date</label><input type="date" id="start-date" name="start_date"></div>
+        </div>
+
+        <!-- Conditional: Photography and Videography -->
+        <div class="conditional-section" data-conditional="media">
+          <h4>Photography &amp; video details</h4>
+          <div class="field-row field-row--2">
+            <div class="field-group"><label for="shoot-type">Shoot Type</label><input type="text" id="shoot-type" name="shoot_type"></div>
+            <div class="field-group"><label for="shoot-date">Date</label><input type="date" id="shoot-date" name="shoot_date"></div>
+          </div>
+          <div class="field-row field-row--2">
+            <div class="field-group"><label for="location">Location</label><input type="text" id="location" name="location"></div>
+            <div class="field-group"><label for="hours">Estimated Hours</label><input type="number" id="hours" name="hours" min="0"></div>
+          </div>
+          <div class="field-row field-row--2">
+            <div class="field-group"><label for="num-photos">Number of Final Photos</label><input type="number" id="num-photos" name="num_photos" min="0"></div>
+            <div class="field-group"><label for="video-length">Desired Video Length</label><input type="text" id="video-length" name="video_length"></div>
+          </div>
+          <div class="field-row field-row--2">
+            <div class="field-group"><label for="usage">Usage Platform</label><input type="text" id="usage" name="usage" placeholder="Website, social, broadcast..."></div>
+            <div class="field-group"><label for="deadline">Delivery Deadline</label><input type="date" id="deadline" name="deadline"></div>
+          </div>
+          <div class="field-group"><label for="editing">Editing Needs</label><textarea id="editing" name="editing"></textarea></div>
+        </div>
+
+        <div style="margin-top:12px;">
+          <button type="submit" class="btn btn--accent btn--block">Submit Quote Request</button>
+        </div>
+      </form>
+
+      <div id="quote-success" class="form-success">
+        <div class="icon">&#10003;</div>
+        <h2>Thanks &mdash; your request is in.</h2>
+        <p class="lede center">A member of the ProMedius team will follow up shortly to confirm details and put together your quote.</p>
+      </div>
+
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="logo"><img src="images/logo.png" alt="ProMedius"></div>
+        <p>Elevate Experiences. Inspire Joy.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="work.html">Work</a></li>
+          <li><a href="reviews.html">Reviews</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="services-marketing.html">Marketing</a></li>
+          <li><a href="services-photography-videography.html">Photography and Videography</a></li>
+          <li><a href="services-pro-audio-event-production.html">Pro Audio and Event Production</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Resources</h4>
+        <ul>
+          <li><a href="quote.html">Request a Quote</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="privacy-policy.html">Privacy Policy</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:hello@promedius.org">hello@promedius.org</a></li>
+          <li><a href="tel:+16512856691">651-285-6691</a></li>
+          <li>Twin Cities &amp; Greater Minnesota</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 ProMedius. All rights reserved.</span>
+      <span>Twin Cities &amp; Greater Minnesota</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
