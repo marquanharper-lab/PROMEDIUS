@@ -90,7 +90,9 @@
         This quote is a starting point. Final pricing is confirmed after a short consultation and once all project details are finalized. We typically respond within <strong>[Insert real turnaround, e.g., 1&ndash;2 business days]</strong>.
       </div>
 
-      <form id="quote-form" class="form-card reveal">
+      <form id="quote-form" class="form-card reveal" name="quote" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+        <input type="hidden" name="form-name" value="quote">
+        <p class="hint" hidden><label>Don't fill this out if you're human: <input name="bot-field"></label></p>
 
         <div class="field-group">
           <label>Which service do you need? <span class="req">*</span></label>
@@ -259,6 +261,7 @@
 
         <div style="margin-top:12px;">
           <button type="submit" class="btn btn--accent btn--block">Submit Quote Request</button>
+          <p id="quote-error" class="hint" hidden>Something went wrong sending your request. Please email us directly at <a href="mailto:hello@promedius.org">hello@promedius.org</a>.</p>
         </div>
       </form>
 

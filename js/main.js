@@ -181,21 +181,43 @@ document.addEventListener('DOMContentLoaded', () => {
 
     quoteForm.addEventListener('submit', (e) => {
       e.preventDefault();
-      quoteForm.hidden = true;
-      const success = document.querySelector('#quote-success');
-      if (success) success.classList.add('is-visible');
-      quoteForm.closest('.form-card')?.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'start' });
+      const errorEl = document.querySelector('#quote-error');
+      if (errorEl) errorEl.hidden = true;
+      fetch('/', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+        body: new URLSearchParams(new FormData(quoteForm)).toString()
+      }).then((res) => {
+        if (!res.ok) throw new Error('Form submission failed');
+        quoteForm.hidden = true;
+        const success = document.querySelector('#quote-success');
+        if (success) success.classList.add('is-visible');
+        quoteForm.closest('.form-card')?.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'start' });
+      }).catch(() => {
+        if (errorEl) errorEl.hidden = false;
+      });
     });
   }
 
-  /* ---- Generic contact form (demo submit) ---- */
+  /* ---- Contact form ---- */
   const contactForm = document.querySelector('#contact-form');
   if (contactForm) {
     contactForm.addEventListener('submit', (e) => {
       e.preventDefault();
-      contactForm.hidden = true;
-      const success = document.querySelector('#contact-success');
-      if (success) success.classList.add('is-visible');
+      const errorEl = document.querySelector('#contact-error');
+      if (errorEl) errorEl.hidden = true;
+      fetch('/', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+        body: new URLSearchParams(new FormData(contactForm)).toString()
+      }).then((res) => {
+        if (!res.ok) throw new Error('Form submission failed');
+        contactForm.hidden = true;
+        const success = document.querySelector('#contact-success');
+        if (success) success.classList.add('is-visible');
+      }).catch(() => {
+        if (errorEl) errorEl.hidden = false;
+      });
     });
   }
 

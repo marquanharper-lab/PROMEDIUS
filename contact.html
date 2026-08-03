@@ -86,7 +86,9 @@
   <section class="section" style="padding-top:24px;">
     <div class="container" style="display:grid; gap:56px; grid-template-columns: 1fr;">
       <div class="reveal" style="max-width:640px;">
-        <form id="contact-form" class="form-card">
+        <form id="contact-form" class="form-card" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+          <input type="hidden" name="form-name" value="contact">
+          <p class="hint" hidden><label>Don't fill this out if you're human: <input name="bot-field"></label></p>
           <div class="field-row field-row--2">
             <div class="field-group"><label for="c-name">Name <span class="req">*</span></label><input type="text" id="c-name" name="name" required autocomplete="name"></div>
             <div class="field-group"><label for="c-org">Organization</label><input type="text" id="c-org" name="organization" autocomplete="organization"></div>
@@ -112,6 +114,7 @@
             <textarea id="c-message" name="message" required></textarea>
           </div>
           <button type="submit" class="btn btn--accent btn--block">Send Message</button>
+          <p id="contact-error" class="hint" hidden>Something went wrong sending your message. Please email us directly at <a href="mailto:hello@promedius.org">hello@promedius.org</a>.</p>
         </form>
         <div id="contact-success" class="form-success">
           <div class="icon">&#10003;</div>
